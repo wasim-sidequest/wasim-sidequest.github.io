@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="nl" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shop alle producten — SIDEQUEST</title>
+  <meta name="description" content="Shop alle drops van SIDEQUEST: hoodies, tees, cargo’s, caps, oordopjes, headphones, LED-strips, keyboards en meer. Gratis verzending vanaf €50.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="canonical" href="https://www.sidequeststore.nl/shop.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SIDEQUEST">
+  <meta property="og:title" content="Shop alle producten — SIDEQUEST">
+  <meta property="og:description" content="Shop alle drops van SIDEQUEST: hoodies, tees, cargo’s, caps, oordopjes, headphones, LED-strips, keyboards en meer. Gratis verzending vanaf €50.">
+  <meta property="og:image" content="assets/img/site/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/site/favicon.svg" type="image/svg+xml">
+      <link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/products.js" defer></script>
+  <script src="assets/js/overrides.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/shop.js" defer></script>
+</head>
+<body data-page="shop">
+  <div id="site-header"></div>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav aria-label="Kruimelpad"><ol class="breadcrumbs" id="shop-crumbs"><li><a href="index.html">Home</a></li><li aria-current="page">Shop</li></ol></nav>
+        <h1 id="shop-title">Alle producten</h1>
+        <p class="lead" id="shop-lead">Alle streetwear, tech en room-setup gear op één plek. Filter, zoek en vind je next favorite.</p>
+      </div>
+    </section>
+    <section class="container" aria-label="Productoverzicht">
+      <div class="shop-toolbar">
+        <div class="chips" id="cat-chips" role="group" aria-label="Filter op categorie"></div>
+        <div class="toolbar-right" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+          <div class="search-field"><span data-icon="search"></span><label class="sr-only" for="shop-search">Zoek in de shop</label><input id="shop-search" type="search" placeholder="Zoek producten…" autocomplete="off"></div>
+          <div class="select"><label class="sr-only" for="shop-sort">Sorteren</label>
+            <select id="shop-sort">
+              <option value="aanbevolen">Aanbevolen</option>
+              <option value="populair">Populariteit</option>
+              <option value="prijs-laag">Prijs: laag naar hoog</option>
+              <option value="prijs-hoog">Prijs: hoog naar laag</option>
+              <option value="beoordeling">Beste beoordeling</option>
+              <option value="naam">Naam A–Z</option>
+            </select>
+          </div>
+          <button class="btn btn--outline btn--sm filters-toggle" type="button" data-open="shop-filters" aria-controls="shop-filters" aria-expanded="false"><span data-icon="filter"></span> Filters</button>
+        </div>
+      </div>
+      <div class="shop-layout">
+        <aside class="filters" id="shop-filters" aria-label="Filters">
+          <div class="filters__head"><h2>Filters</h2><button class="icon-btn" type="button" data-close aria-label="Filters sluiten"><span data-icon="close"></span></button></div>
+          <div class="filter-group"><h3>Categorie</h3><div id="filter-cats"></div></div>
+          <div class="filter-group"><h3>Prijs</h3>
+            <div class="price-range">
+              <label class="sr-only" for="price-min">Minimale prijs</label><input id="price-min" type="number" min="0" inputmode="numeric" placeholder="€ min">
+              <span class="muted">–</span>
+              <label class="sr-only" for="price-max">Maximale prijs</label><input id="price-max" type="number" min="0" inputmode="numeric" placeholder="€ max">
+            </div>
+          </div>
+          <div class="filter-group"><h3>Overig</h3>
+            <label class="check"><input type="checkbox" id="filter-sale"> In de aanbieding</label>
+            <label class="check"><input type="checkbox" id="filter-rating"> 4,8 sterren of hoger</label>
+            <label class="check"><input type="checkbox" id="filter-new"> Nieuw binnen</label>
+          </div>
+          <div class="filter-group" style="border:0;display:grid;gap:10px">
+            <button class="btn btn--outline btn--sm btn--block" type="button" id="filters-reset">Wis alle filters</button>
+            <button class="btn btn--sm btn--block filters-toggle" type="button" data-close id="filters-apply">Toon resultaten</button>
+          </div>
+        </aside>
+        <div>
+          <p class="result-count" id="result-count" aria-live="polite" style="margin-bottom:20px"></p>
+          <div class="product-grid product-grid--3" id="shop-grid"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div id="site-footer"></div>
+  <noscript><div style="position:fixed;bottom:0;left:0;right:0;background:#0a0a0b;color:#fff;padding:14px;text-align:center;font-size:14px">Schakel JavaScript in om te winkelen bij SIDEQUEST.</div></noscript>
+</body>
+</html>
